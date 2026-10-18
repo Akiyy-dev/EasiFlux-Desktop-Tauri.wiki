@@ -1,0 +1,1 @@
+文档基准：main `f12feae` · 核对日期：2026-10-18 · [文档首页](https://github.com/Akiyy-dev/EasiFlux-Desktop-Tauri/wiki/Home) · [源码](https://github.com/Akiyy-dev/EasiFlux-Desktop-Tauri/tree/f12feae30e9ee2478ca86fde6e050b83bc66e6f2)
